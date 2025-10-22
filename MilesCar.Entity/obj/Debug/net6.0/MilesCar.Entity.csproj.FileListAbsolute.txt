@@ -1,0 +1,15 @@
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.csproj.AssemblyReference.cache
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.AssemblyInfoInputs.cache
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.AssemblyInfo.cs
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.csproj.CoreCompileInputs.cache
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\bin\Debug\net6.0\MilesCar.Entity.deps.json
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\bin\Debug\net6.0\MilesCar.Entity.dll
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\bin\Debug\net6.0\MilesCar.Entity.pdb
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\bin\Debug\net6.0\MilesCar.Abstraction.dll
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\bin\Debug\net6.0\MilesCar.Abstraction.pdb
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.D8D44F8E.Up2Date
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.dll
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\refint\MilesCar.Entity.dll
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\MilesCar.Entity.pdb
+D:\Pruebas API\Vehiculo\MilesCar\MilesCar.Entity\obj\Debug\net6.0\ref\MilesCar.Entity.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "2gR5fQzU1LIwiVDBUuzVPMZBRtlSCf6u3Lh4Xp0OblU=",
+  "Source": "MilesCar.Rest",
+  "BasePath": "_content/MilesCar.Rest",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

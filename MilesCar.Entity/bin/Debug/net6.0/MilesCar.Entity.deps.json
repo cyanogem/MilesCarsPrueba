@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "MilesCar.Entity/1.0.0": {
+        "dependencies": {
+          "MilesCar.Abstraction": "1.0.0"
+        },
+        "runtime": {
+          "MilesCar.Entity.dll": {}
+        }
+      },
+      "MilesCar.Abstraction/1.0.0": {
+        "runtime": {
+          "MilesCar.Abstraction.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MilesCar.Entity/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MilesCar.Abstraction/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

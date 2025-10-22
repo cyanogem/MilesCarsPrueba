@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "MilesCar.Rest.Controllers.VehiculoController",
+    "Method": "BuscarVehiculos",
+    "RelativePath": "api/Vehiculo/BuscarVehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parametros",
+        "Type": "MilesCar.Abstraction.DTO.Vehiculo.BuscarVehiculosRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MilesCar.Abstraction.DTO.ResponseServicesDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
